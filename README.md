@@ -1,12 +1,19 @@
 [![make.fun bounty](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e)
-[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e/lluo38403-cyber/b16-moon-review/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e)
-[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e/lluo38403-cyber/b16-moon-review/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e)
-[View this bounty on make.fun](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e)
+[![make.fun rank](https://make.fun/badge/rank/lluo38403-cyber/b16-moon-review.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e)
+[![make.fun reward](https://make.fun/badge/reward/lluo38403-cyber/b16-moon-review.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e)
 
-# One Line: The Moon's Review of Earth
+# The Moon's Review of Humanity
 
-Four billion years pulling your tides, and the species that finally looked up just asked me for better lighting.
+My entry for the make.fun "One Line: The Moon's Review of Humanity" bounty — the Moon reviews us in a single line.
 
-This program writes the entry above (112 characters) to `/output/entry.txt`.
+> Four billion years pulling your tides, and the species that finally looked up just asked me for better lighting.
 
-Run it with `python3 main.py`.
+## Run
+
+```bash
+python3 main.py
+```
+
+This validates the entry (at most 140 characters) and writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set).
+
+Four billion years of tidal work, and humanity's first review is a lighting request — the Moon has every right to be unimpressed, and very little reason to hurry back.
